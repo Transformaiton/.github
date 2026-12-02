@@ -34,6 +34,14 @@ Each tool below has a plain-English README with install and usage guides.
 | [Saved Library](https://github.com/Transformaiton/saved-library) | Turns your Instagram Saved posts into a searchable library with a to-do list |
 | [Finance & Assets Dashboard](https://github.com/Transformaiton/APP-finance-assets-dashboard) | Personal or small-business dashboard for accounts and assets |
 | [REA](https://github.com/Transformaiton/rea) | AI agents that reverse engineer apps and websites, down to native binaries |
+| [MailCraft](https://github.com/Transformaiton/mailcraft) | Free, local-first desktop email client that works like Outlook |
+
+## 🤖 AI assistants & automation
+| Tool | What it does |
+|---|---|
+| [AI Workflow Automation](https://github.com/Transformaiton/activepieces) | Self-hosted workflow automation and AI agents (based on Activepieces) |
+| [Jarvis](https://github.com/Transformaiton/jarvis) | Personal AI assistant on Claude Code that automates daily tasks |
+| [Caveman](https://github.com/Transformaiton/caveman) | Cuts AI token bills by shortening answers and tool output |
 
 ## Credits
 Many of these tools are based on open-source projects. Each repository keeps its original license and credits its original authors. Transformaiton.com is not affiliated with or endorsed by them.
